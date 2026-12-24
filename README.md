@@ -1,4 +1,4 @@
-# 🚀 AWS Event-Driven File Upload Platform
+# 🚀 AWS Mubarak Event-Driven File Upload Platform
 
 <p align="center">
   <img src="screenshots/banner.png" width="100%" alt="AWS Event-Driven File Upload Platform Banner">
